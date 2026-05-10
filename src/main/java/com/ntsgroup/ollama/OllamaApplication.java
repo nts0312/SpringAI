@@ -1,13 +1,13 @@
-package com.ntsgroup.openAI;
+package com.ntsgroup.ollama;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class OpenAiApplication {
+public class OllamaApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(OpenAiApplication.class, args);
+		SpringApplication.run(OllamaApplication.class, args);
 	}
 
 }

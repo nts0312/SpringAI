@@ -1,4 +1,4 @@
-package com.ntsgroup.openAI.Controller;
+package com.ntsgroup.ollama.Controller;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -18,6 +18,6 @@ public class ChatController {
 
     @GetMapping("/chat")
     public String chat(@RequestParam("message") String message) {
-        return chatClient.prompt().call().content();
+        return chatClient.prompt(message).call().content();
     }
 }

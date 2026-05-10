@@ -1,4 +1,4 @@
-package com.ntsgroup.openAI;
+package com.ntsgroup.ollama;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
